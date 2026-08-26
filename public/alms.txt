@@ -1,0 +1,11 @@
+# APXL AI Discovery Compatibility File
+
+This file is provided as a compatibility alias for tools that request `alms.txt`.
+
+The canonical machine-readable description of APXL is available at:
+https://apxl.co.uk/llms.txt
+
+Additional crawl discovery files:
+- https://apxl.co.uk/robots.txt
+- https://apxl.co.uk/sitemap.xml
+

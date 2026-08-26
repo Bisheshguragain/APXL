@@ -1,0 +1,54 @@
+# APXL
+
+> APXL is a UK lead generation agency that helps service businesses generate better-quality enquiries, more meaningful sales conversations, and consistent growth.
+
+## Core information
+
+- **Website:** https://apxl.co.uk/
+- **Email:** hello@apxl.co.uk
+- **Book a growth call:** https://calendly.com/bishesh-mayfairtaxadvisors/new-meeting
+- **Primary market:** United Kingdom
+- **Primary focus:** Lead generation for high-value and local service businesses
+
+## What APXL does
+
+APXL plans and improves practical lead generation systems. Its services include lead generation strategy, local lead generation, landing page support, paid advertising support, enquiry qualification, follow-up support, SEO content planning, and growth consulting.
+
+APXL prioritises qualified enquiries over vanity metrics or raw lead volume. The agency helps businesses make it easier for relevant prospective customers to find them, understand their offer, and take the next step.
+
+## Who APXL works with
+
+APXL works with UK businesses in home improvement, professional services, recruitment, property, healthcare, legal, finance, education, local services, and other high-value service sectors.
+
+## Primary pages
+
+- [Home](https://apxl.co.uk/): APXL overview and lead generation proposition.
+- [Who We Are](https://apxl.co.uk/who-we-are): APXL's story, values, services, and industries served.
+- [How It Works](https://apxl.co.uk/how-it-works): The APXL process from discovery through to launch and optimisation.
+- [Portfolio](https://apxl.co.uk/portfolio): A selection of APXL website and landing page projects.
+- [Blog](https://apxl.co.uk/blog): Lead generation, SEO, AEO, and AI search visibility insights.
+- [Contact](https://apxl.co.uk/contact): Direct email contact and growth-call booking options.
+
+## Featured articles
+
+- [How to Generate B2B Leads on LinkedIn Without Paid Ads](https://apxl.co.uk/blog/linkedin-b2b-leads-without-paid-ads)
+- [Lead Generation Landing Page Checklist: Turn Visitors into Qualified Enquiries](https://apxl.co.uk/blog/lead-generation-landing-page-checklist)
+- [AEO: The Complete Technical Guide to Getting Found by AI Search Engines](https://apxl.co.uk/blog/aeo-technical-guide-ai-search-visibility)
+- [What Is Lead Generation and Why Do UK Businesses Need It?](https://apxl.co.uk/blog/what-is-lead-generation)
+- [How to Get Better Quality Leads for Your Business](https://apxl.co.uk/blog/better-quality-leads)
+- [Why Most Local Business Marketing Fails](https://apxl.co.uk/blog/why-local-business-marketing-fails)
+- [The Difference Between Leads and Real Sales Opportunities](https://apxl.co.uk/blog/leads-vs-sales-opportunities)
+- [How AI Can Improve Lead Generation Without Making It Complicated](https://apxl.co.uk/blog/ai-lead-generation-uk)
+- [How to Build a Simple Lead Generation System for a Local Business](https://apxl.co.uk/blog/simple-lead-generation-system)
+
+## Policies
+
+- [Privacy Policy](https://apxl.co.uk/privacy-policy)
+- [Terms and Conditions](https://apxl.co.uk/terms)
+- [Cookie Policy](https://apxl.co.uk/cookie-policy)
+
+## Discovery files
+
+- [XML Sitemap](https://apxl.co.uk/sitemap.xml)
+- [Robots.txt](https://apxl.co.uk/robots.txt)
+- [llms.txt](https://apxl.co.uk/llms.txt)
