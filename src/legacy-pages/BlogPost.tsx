@@ -12,7 +12,7 @@ const CALENDLY = "https://calendly.com/bishesh-mayfairtaxadvisors/new-meeting";
 /* ─── Inline CTA component ─── */
 function InlineCTA({ headline, sub }: { headline: string; sub: string }) {
   return (
-    <div style={{
+    <div className="blog-inline-cta" style={{
       backgroundColor: "#0D1B2A",
       borderRadius: "1rem",
       padding: "2rem 2.25rem",
@@ -33,7 +33,7 @@ function InlineCTA({ headline, sub }: { headline: string; sub: string }) {
 
 function Callout({ children }: { children: React.ReactNode }) {
   return (
-    <div style={{
+    <div className="blog-callout" style={{
       backgroundColor: "rgba(0,229,160,0.06)",
       border: "1px solid rgba(0,229,160,0.25)",
       borderRadius: "0.75rem",
@@ -50,7 +50,7 @@ function Callout({ children }: { children: React.ReactNode }) {
 
 function KeyTakeaways({ points }: { points: string[] }) {
   return (
-    <div style={{
+    <div className="blog-key-takeaways" style={{
       backgroundColor: "#F7F9FC",
       border: "1px solid #E2E8F0",
       borderRadius: "1rem",
@@ -1072,7 +1072,7 @@ export default function BlogPost() {
       />
 
       {/* Hero */}
-      <section className="apxl-hero" style={{ borderBottom: "1px solid rgba(0,229,160,0.15)" }}>
+      <section className="apxl-hero blog-article-hero" style={{ borderBottom: "1px solid rgba(0,229,160,0.15)" }}>
         <div className="container">
           <div style={{ maxWidth: "760px", margin: "0 auto" }}>
             <Link href="/blog" style={{ display: "inline-flex", alignItems: "center", gap: "0.5rem", color: "rgba(255,255,255,0.55)", fontSize: "0.875rem", textDecoration: "none", marginBottom: "2rem", transition: "color 150ms ease" }}
@@ -1082,13 +1082,13 @@ export default function BlogPost() {
               <ArrowLeft size={14} /> Back to Insights
             </Link>
 
-            <div style={{ display: "flex", alignItems: "center", gap: "1rem", marginBottom: "1.5rem" }}>
+            <div className="blog-article-hero-meta" style={{ display: "flex", alignItems: "center", gap: "1rem", marginBottom: "1.5rem" }}>
               <span style={{ backgroundColor: "rgba(0,229,160,0.1)", border: "1px solid rgba(0,229,160,0.2)", borderRadius: "2rem", padding: "0.25rem 0.75rem", color: "#00E5A0", fontFamily: "'Sora', sans-serif", fontWeight: 600, fontSize: "0.75rem" }}>{post.category}</span>
               <span style={{ color: "#94A3B8", fontSize: "0.8125rem", display: "flex", alignItems: "center", gap: "0.375rem" }}><Clock size={12} /> {post.readTime}</span>
               <span style={{ color: "#94A3B8", fontSize: "0.8125rem" }}>{post.date}</span>
             </div>
 
-            <h1 className="apxl-heading-light" style={{ fontSize: "clamp(1.75rem, 4vw, 2.75rem)", marginBottom: "1.5rem", lineHeight: 1.2 }}>
+            <h1 className="apxl-heading-light blog-article-hero-title" style={{ fontSize: "clamp(1.75rem, 4vw, 2.75rem)", marginBottom: "1.5rem", lineHeight: 1.2 }}>
               {post.title}
             </h1>
           </div>
@@ -1096,14 +1096,14 @@ export default function BlogPost() {
       </section>
 
       {/* Article body — full-width two-column layout */}
-      <section style={{ backgroundColor: "#FFFFFF", padding: "4rem 0 5rem" }}>
+      <section className="blog-article-body" style={{ backgroundColor: "#FFFFFF", padding: "4rem 0 5rem" }}>
         <div className="container">
-          <div style={{ display: "grid", gridTemplateColumns: "1fr 320px", gap: "3rem", alignItems: "start", maxWidth: "1200px", margin: "0 auto" }}>
+          <div className="blog-article-layout" style={{ display: "grid", gridTemplateColumns: "minmax(0, 1fr) 320px", gap: "3rem", alignItems: "start", maxWidth: "1200px", margin: "0 auto" }}>
 
             {/* ── Main content column ── */}
-            <article>
+            <article className="blog-article-content">
               {/* Intro */}
-              <p style={{ color: "#4A5568", fontSize: "1.0625rem", lineHeight: 1.9, marginBottom: "2.5rem", fontStyle: "italic", borderLeft: "3px solid #00E5A0", paddingLeft: "1.25rem" }}>
+              <p className="blog-article-intro" style={{ color: "#4A5568", fontSize: "1.0625rem", lineHeight: 1.9, marginBottom: "2.5rem", fontStyle: "italic", borderLeft: "3px solid #00E5A0", paddingLeft: "1.25rem" }}>
                 {post.intro}
               </p>
 
@@ -1114,8 +1114,8 @@ export default function BlogPost() {
 
               {/* Article sections */}
               {post.sections.map((section, idx) => (
-                <div key={section.h2} id={`section-${idx}`} style={{ marginBottom: "3rem", scrollMarginTop: "120px" }}>
-                  <h2 style={{ fontFamily: "'Sora', sans-serif", fontWeight: 700, color: "#0D1B2A", fontSize: "clamp(1.125rem, 2.5vw, 1.5rem)", marginBottom: "1.25rem", lineHeight: 1.3, borderBottom: "2px solid #F0F4F8", paddingBottom: "0.75rem" }}>
+                <div className="blog-article-section" key={section.h2} id={`section-${idx}`} style={{ marginBottom: "3rem", scrollMarginTop: "120px" }}>
+                  <h2 className="blog-article-h2" style={{ fontFamily: "'Sora', sans-serif", fontWeight: 700, color: "#0D1B2A", fontSize: "clamp(1.125rem, 2.5vw, 1.5rem)", marginBottom: "1.25rem", lineHeight: 1.3, borderBottom: "2px solid #F0F4F8", paddingBottom: "0.75rem" }}>
                     {section.h2}
                   </h2>
                   <div style={{ color: "#4A5568", lineHeight: 1.9, fontSize: "1rem" }}>
@@ -1127,7 +1127,7 @@ export default function BlogPost() {
               <div className="apxl-divider" style={{ margin: "2.5rem 0" }} />
 
               {/* Final CTA */}
-              <div style={{ backgroundColor: "#0D1B2A", borderRadius: "1rem", padding: "2.5rem", textAlign: "center", border: "1px solid rgba(0,229,160,0.2)" }}>
+              <div className="blog-article-final-cta" style={{ backgroundColor: "#0D1B2A", borderRadius: "1rem", padding: "2.5rem", textAlign: "center", border: "1px solid rgba(0,229,160,0.2)" }}>
                 <p className="apxl-emerald-label" style={{ marginBottom: "0.75rem" }}>Ready to take action?</p>
                 <h3 style={{ fontFamily: "'Sora', sans-serif", fontWeight: 700, color: "#FFFFFF", fontSize: "1.375rem", marginBottom: "0.875rem" }}>Book a free growth call with APXL</h3>
                 <p style={{ color: "rgba(255,255,255,0.65)", fontSize: "0.9375rem", marginBottom: "1.75rem", maxWidth: "480px", margin: "0 auto 1.75rem", lineHeight: 1.7 }}>Find out how APXL can help your UK business generate better quality enquiries and turn them into real sales opportunities.</p>
@@ -1138,9 +1138,9 @@ export default function BlogPost() {
             </article>
 
             {/* ── Sticky sidebar ── */}
-            <aside style={{ position: "sticky", top: "120px" }}>
+            <aside className="blog-article-aside" style={{ position: "sticky", top: "120px" }}>
               {/* Table of contents */}
-              <div style={{ backgroundColor: "#F7F9FC", border: "1px solid #E2E8F0", borderRadius: "1rem", padding: "1.5rem", marginBottom: "1.5rem" }}>
+              <div className="blog-article-side-card" style={{ backgroundColor: "#F7F9FC", border: "1px solid #E2E8F0", borderRadius: "1rem", padding: "1.5rem", marginBottom: "1.5rem" }}>
                 <p style={{ fontFamily: "'Sora', sans-serif", fontWeight: 700, color: "#0D1B2A", fontSize: "0.875rem", textTransform: "uppercase", letterSpacing: "0.06em", marginBottom: "1rem" }}>In this article</p>
                 <nav style={{ display: "flex", flexDirection: "column", gap: "0.5rem" }}>
                   {post.sections.map((section, idx) => (
@@ -1158,7 +1158,7 @@ export default function BlogPost() {
               </div>
 
               {/* Sidebar CTA */}
-              <div style={{ backgroundColor: "#0D1B2A", borderRadius: "1rem", padding: "1.5rem", border: "1px solid rgba(0,229,160,0.2)" }}>
+              <div className="blog-article-side-card" style={{ backgroundColor: "#0D1B2A", borderRadius: "1rem", padding: "1.5rem", border: "1px solid rgba(0,229,160,0.2)" }}>
                 <p style={{ fontFamily: "'Sora', sans-serif", fontWeight: 700, color: "#FFFFFF", fontSize: "1rem", marginBottom: "0.625rem", lineHeight: 1.4 }}>Want more leads for your business?</p>
                 <p style={{ color: "rgba(255,255,255,0.6)", fontSize: "0.8125rem", lineHeight: 1.65, marginBottom: "1.25rem" }}>Book a free 30-minute growth call with the APXL team.</p>
                 <a href={CALENDLY} target="_blank" rel="noopener noreferrer" className="apxl-btn-primary" style={{ textDecoration: "none", display: "flex", alignItems: "center", justifyContent: "center", gap: "0.5rem", fontSize: "0.875rem", padding: "0.75rem 1.25rem", width: "100%" }}>
@@ -1167,7 +1167,7 @@ export default function BlogPost() {
               </div>
 
               {/* Share */}
-              <div style={{ marginTop: "1.5rem", padding: "1.25rem", backgroundColor: "#F7F9FC", borderRadius: "1rem", border: "1px solid #E2E8F0" }}>
+              <div className="blog-article-side-card" style={{ marginTop: "1.5rem", padding: "1.25rem", backgroundColor: "#F7F9FC", borderRadius: "1rem", border: "1px solid #E2E8F0" }}>
                 <p style={{ fontFamily: "'Sora', sans-serif", fontWeight: 600, color: "#0D1B2A", fontSize: "0.8125rem", marginBottom: "0.75rem" }}>Share this article</p>
                 <div style={{ display: "flex", gap: "0.625rem" }}>
                   <a href={`https://twitter.com/intent/tweet?text=${encodeURIComponent(post.title)}&url=${encodeURIComponent('https://apxl.co.uk/blog/' + slug)}`} target="_blank" rel="noopener noreferrer" style={{ flex: 1, display: "flex", alignItems: "center", justifyContent: "center", padding: "0.5rem", backgroundColor: "#FFFFFF", border: "1px solid #E2E8F0", borderRadius: "0.5rem", color: "#4A5568", fontSize: "0.75rem", fontWeight: 600, textDecoration: "none", gap: "0.375rem", transition: "border-color 150ms ease" }}
@@ -1200,6 +1200,35 @@ export default function BlogPost() {
           </div>
         </div>
       </section>
+      <style>{`
+        @media (max-width: 900px) {
+          .blog-article-body { padding: 2.75rem 0 3.5rem !important; }
+          .blog-article-layout { grid-template-columns: minmax(0, 1fr) !important; gap: 2.25rem !important; }
+          .blog-article-aside { position: static !important; top: auto !important; display: grid; grid-template-columns: 1fr; gap: 1rem; }
+          .blog-article-aside > .blog-article-side-card { margin: 0 !important; }
+        }
+        @media (max-width: 640px) {
+          .blog-article-hero { padding-bottom: 2.75rem !important; }
+          .blog-article-hero-meta { gap: 0.5rem !important; flex-wrap: wrap; margin-bottom: 1.15rem !important; }
+          .blog-article-hero-meta > span { font-size: 0.72rem !important; }
+          .blog-article-hero-title { font-size: 2rem !important; line-height: 1.16 !important; margin-bottom: 0 !important; }
+          .blog-article-content { min-width: 0; }
+          .blog-article-intro { font-size: 1rem !important; line-height: 1.75 !important; padding-left: 1rem !important; margin-bottom: 1.75rem !important; }
+          .blog-article-section { margin-bottom: 2.2rem !important; scroll-margin-top: 96px !important; }
+          .blog-article-h2 { font-size: 1.2rem !important; line-height: 1.35 !important; margin-bottom: 1rem !important; padding-bottom: 0.65rem !important; }
+          .blog-article-section > div { font-size: 0.98rem !important; line-height: 1.8 !important; }
+          .blog-article-final-cta { padding: 1.5rem 1.1rem !important; border-radius: 0.85rem !important; }
+          .blog-article-final-cta h3 { font-size: 1.18rem !important; line-height: 1.35 !important; }
+          .blog-article-final-cta a { width: 100%; justify-content: center; padding: 0.85rem 1rem !important; }
+          .blog-article-side-card { padding: 1.1rem !important; border-radius: 0.85rem !important; }
+          .blog-inline-cta { padding: 1.35rem 1.1rem !important; margin: 2rem 0 !important; border-radius: 0.85rem !important; }
+          .blog-inline-cta a { align-self: stretch !important; justify-content: center; min-height: 44px; }
+          .blog-callout { padding: 1rem !important; margin: 1.5rem 0 !important; font-size: 0.92rem !important; }
+          .blog-key-takeaways { padding: 1.25rem 1rem !important; margin: 1.75rem 0 !important; border-radius: 0.85rem !important; }
+          .blog-key-takeaways li { gap: 0.6rem !important; }
+          .blog-key-takeaways li span { font-size: 0.9rem !important; line-height: 1.6 !important; }
+        }
+      `}</style>
     </PageWrapper>
   );
 }
