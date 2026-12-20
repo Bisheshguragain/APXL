@@ -3,7 +3,7 @@ import { SITE_URL } from "@/lib/seo";
 
 export const US_PACKAGES_TITLE = "US Content Marketing Packages for Professional Firms";
 export const US_PACKAGES_DESCRIPTION = "LinkedIn content and social media packages for US tax, accounting, legal and consulting firms. From $1,000/month with APXL. Book a free growth call.";
-export const US_PACKAGES_URL = `${SITE_URL}/us-packages`;
+export const US_PACKAGES_URL = "https://www.apxl.co.uk/us-packages";
 
 const packages = [
   { name: "Essential", price: 1000, description: "12 content pieces including 3 carousels per month for one LinkedIn platform, with captions, hashtags, calendar, scheduling and a monthly mini-report." },

@@ -7,4 +7,4 @@ Compatibility discovery file: https://apxl.co.uk/alms.txt
 XML sitemap: https://apxl.co.uk/sitemap.xml
 Crawler directives: https://apxl.co.uk/robots.txt
 
-US professional-services content packages (prices in USD): https://apxl.co.uk/us-packages
+US professional-services content packages (prices in USD): https://www.apxl.co.uk/us-packages
