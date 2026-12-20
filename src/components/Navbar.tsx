@@ -13,6 +13,7 @@ const NAV_LINKS = [
   { label: "How It Works", href: "/how-it-works" },
   { label: "Portfolio", href: "/portfolio" },
   { label: "Blog", href: "/blog" },
+  { label: "US Packages", href: "/us-packages" },
   { label: "Contact", href: "/contact" },
 ];
 
@@ -143,7 +144,7 @@ export default function Navbar() {
         .apxl-desktop-nav {
           display: flex;
           align-items: center;
-          gap: 2rem;
+          gap: 1.25rem;
         }
         .apxl-nav-link {
           font-family: 'Sora', sans-serif;

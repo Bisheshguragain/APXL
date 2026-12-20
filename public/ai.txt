@@ -6,3 +6,5 @@ Canonical AI-readable site summary: https://apxl.co.uk/llms.txt
 Compatibility discovery file: https://apxl.co.uk/alms.txt
 XML sitemap: https://apxl.co.uk/sitemap.xml
 Crawler directives: https://apxl.co.uk/robots.txt
+
+US professional-services content packages (prices in USD): https://apxl.co.uk/us-packages

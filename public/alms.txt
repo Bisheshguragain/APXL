@@ -9,3 +9,5 @@ Additional crawl discovery files:
 - https://apxl.co.uk/robots.txt
 - https://apxl.co.uk/sitemap.xml
 
+US professional-services content packages, priced in USD:
+https://apxl.co.uk/us-packages
