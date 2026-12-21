@@ -271,20 +271,40 @@ export default function USPackages() {
 <a className="btn btn-gold" href="https://calendly.com/bishesh-mayfairtaxadvisors/new-meeting" rel="noopener noreferrer" target="_blank">Book a Growth Call ↗</a>
 </div>
 </div>
-</main><footer>
-<div className="container wrap">
-<div>
-<a aria-label="APXL home" className="logo" href="/"><img alt="APXL — Choose Your Lead" className="brand-logo" height="108" src="/images/apxl-logo-us-gold.png" width="174" /></a>
-<p style={{"margin": "12px 0 0"}}>APXL — London-based, serving US professional firms.<br /><a href="/">apxl.co.uk</a> · <a href="mailto:Sara@APXL.co.uk">Sara@APXL.co.uk</a></p>
-</div>
-<nav aria-label="Footer">
-<a href="#packages">Packages</a>
-<a href="#founding">Founding offer</a>
-<a href="#how">How it works</a>
-<a href="#faq">FAQ</a>
-<a href="https://calendly.com/bishesh-mayfairtaxadvisors/new-meeting" rel="noopener noreferrer" target="_blank">Contact</a>
-<a href="/privacy-policy">Privacy Policy</a><a href="/cookie-policy">Cookie Policy</a></nav>
-</div>
+</main>
+<footer className="us-footer">
+  <div className="container wrap">
+    <div className="footer-grid">
+      <div className="footer-brand">
+        <a aria-label="APXL home" className="logo" href="/"><img alt="APXL — Choose Your Lead" className="brand-logo" height="108" src="/images/apxl-logo-us-gold.png" width="174" /></a>
+        <p className="footer-tagline">More trust.<br />Better conversations.<br /><span>More growth.</span></p>
+        <p className="footer-description">Content marketing for US tax, accounting, legal and consulting firms. London-based, built around your business.</p>
+        <div className="footer-location"><span aria-hidden="true" className="footer-dot"></span>London-based · Serving US firms</div>
+      </div>
+      <nav className="footer-links" aria-label="US packages footer">
+        <h3 className="footer-heading">Explore the packages</h3>
+        <a href="#packages">Monthly packages <span aria-hidden="true">↗</span></a>
+        <a href="#founding">Founding offer <span aria-hidden="true">↗</span></a>
+        <a href="#bonuses">Included bonuses <span aria-hidden="true">↗</span></a>
+        <a href="#how">How it works <span aria-hidden="true">↗</span></a>
+        <a href="#faq">Frequently asked questions <span aria-hidden="true">↗</span></a>
+        <a href="/">Visit APXL <span aria-hidden="true">↗</span></a>
+      </nav>
+      <div className="footer-contact">
+        <p className="footer-heading">Let’s talk about your growth</p>
+        <h3>Your next chapter<br />starts with a conversation.</h3>
+        <p>Have a question about a package? Email Sara or book a growth call to find the right fit.</p>
+        <a className="footer-email" href="mailto:Sara@APXL.co.uk"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="3" stroke="currentColor" strokeWidth="1.7" /><path d="m4 7 8 6 8-6" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" /></svg>Sara@APXL.co.uk</a>
+        <a className="btn btn-gold" href="https://calendly.com/bishesh-mayfairtaxadvisors/new-meeting" rel="noopener noreferrer" target="_blank">Book a Growth Call <span aria-hidden="true">↗</span></a>
+        <span className="footer-contact-note">No commitment. Just a clear next step.</span>
+      </div>
+    </div>
+    <div className="footer-bottom">
+      <p>© {new Date().getFullYear()} APXL. All rights reserved.</p>
+      <nav aria-label="Legal"><a href="/privacy-policy">Privacy Policy</a><a href="/cookie-policy">Cookie Policy</a><a href="/terms">Terms of Service</a></nav>
+      <a className="footer-top" href="#us-main">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </div>
 </footer>
 
     </div>
