@@ -1,11 +1,12 @@
 "use client";
 
+import { GROWTH_CALL_EMAIL_URL } from "@/lib/growth-call-email";
+
 /* APXL How It Works Page — improved visual design with timeline + cards */
 import PageWrapper from "@/components/PageWrapper";
 import SEOHead from "@/components/SEOHead";
 import { ArrowUpRight, CheckCircle2 } from "lucide-react";
 
-const CALENDLY = "https://calendly.com/bishesh-mayfairtaxadvisors/new-meeting";
 
 const STEPS = [
   {
@@ -206,7 +207,7 @@ export default function HowItWorks() {
           <p style={{ color: "rgba(255,255,255,0.65)", fontSize: "1.0625rem", maxWidth: "480px", margin: "0 auto 2.5rem", lineHeight: 1.75 }}>
             A short call is all it takes to find out whether APXL can help your business generate better quality enquiries.
           </p>
-          <a href={CALENDLY} target="_blank" rel="noopener noreferrer" className="apxl-btn-primary" style={{ fontSize: "1rem", textDecoration: "none", display: "inline-flex", alignItems: "center", gap: "0.5rem" }}>
+          <a title="Opens a pre-filled email. Add your details and press Send." href={GROWTH_CALL_EMAIL_URL} className="apxl-btn-primary" style={{ fontSize: "1rem", textDecoration: "none", display: "inline-flex", alignItems: "center", gap: "0.5rem" }}>
             Book a Growth Call <ArrowUpRight size={15} />
           </a>
         </div>

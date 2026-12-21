@@ -1,5 +1,7 @@
 "use client";
 
+import { GROWTH_CALL_EMAIL_URL } from "@/lib/growth-call-email";
+
 /* APXL About Page */
 import PageWrapper from "@/components/PageWrapper";
 import SEOHead from "@/components/SEOHead";
@@ -114,9 +116,9 @@ export default function About() {
           <p className="apxl-fade-up" style={{ color: "#4A5568", fontSize: "1.0625rem", maxWidth: "480px", margin: "0 auto 2.5rem", lineHeight: 1.75 }}>
             Book a short growth call and find out whether APXL is the right fit for your business.
           </p>
-          <Link href="/contact" className="apxl-btn-primary apxl-fade-up" style={{ fontSize: "1rem" }}>
+          <a title="Opens a pre-filled email. Add your details and press Send." href={GROWTH_CALL_EMAIL_URL} className="apxl-btn-primary apxl-fade-up" style={{ fontSize: "1rem" }}>
             Book a Growth Call <ArrowUpRight size={15} />
-          </Link>
+          </a>
         </div>
       </section>
 

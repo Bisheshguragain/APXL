@@ -1,9 +1,11 @@
+import { US_GROWTH_CALL_EMAIL_URL, getUSPackageEmailHref } from "@/lib/growth-call-email";
+
 /* Recreated from the user-supplied reference; all CSS is scoped to this page. */
 export default function USPackages() {
   return (
     <div className="us-packages-page" lang="en-US">
 <a className="skip-link" href="#us-main">Skip to main content</a>
-<div className="topbar"><div className="container wrap"><a href="mailto:Sara@APXL.co.uk">Sara@APXL.co.uk</a></div></div>
+<div className="topbar"><div className="container wrap"><a href="mailto:sara@apxl.co.uk">Sara@APXL.co.uk</a></div></div>
 <header className="site">
 <div className="container wrap">
 <a aria-label="APXL home" className="logo" href="/"><img alt="APXL — Choose Your Lead" className="brand-logo" height="108" src="/images/apxl-logo-us-gold.png" width="174" /></a>
@@ -13,7 +15,7 @@ export default function USPackages() {
 <a href="#bonuses">Free bonuses</a>
 <a href="#how">How it works</a>
 <a href="#faq">FAQ</a>
-<a className="cta" href="https://calendly.com/bishesh-mayfairtaxadvisors/new-meeting" rel="noopener noreferrer" target="_blank">Book a Growth Call</a>
+<a title="Opens a pre-filled email. Add your details and press Send." className="cta" href={US_GROWTH_CALL_EMAIL_URL}>Book a Growth Call</a>
 </nav>
 </div>
 </header>
@@ -27,8 +29,9 @@ export default function USPackages() {
 <p className="tagline">More trust. Better conversations. <span>More growth.</span></p>
 <div className="hero-actions">
 <a className="btn btn-gold" href="#packages">See the packages ↓</a>
-<a className="btn btn-ghost" href="https://calendly.com/bishesh-mayfairtaxadvisors/new-meeting" rel="noopener noreferrer" target="_blank">Book a Growth Call ↗</a>
+<a title="Opens a pre-filled email. Add your details and press Send." className="btn btn-ghost" href={US_GROWTH_CALL_EMAIL_URL}>Book a Growth Call ↗</a>
 </div>
+<p className="hero-email-note">Opens a pre-filled email — add your details and press Send.</p>
 <p className="hero-note">Founding offer: first <strong>3 US Growth clients</strong> get month 6 free — $6,000 instead of $7,200.</p>
 </div>
 <div aria-label="What one month looks like" className="stack">
@@ -90,7 +93,7 @@ export default function USPackages() {
 <li><svg aria-hidden="true" fill="none" height="17" viewBox="0 0 24 24" width="17"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#9a7d1e" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.4"></path></svg><span><strong>Free</strong> LinkedIn profile audit + 30-idea content bank</span></li>
 <li><svg aria-hidden="true" fill="none" height="17" viewBox="0 0 24 24" width="17"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#9a7d1e" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.4"></path></svg><span>2 revision rounds included</span></li>
 </ul>
-<a className="btn btn-navy" href="https://calendly.com/bishesh-mayfairtaxadvisors/new-meeting" rel="noopener noreferrer" target="_blank">Start with Essential</a>
+<a title="Opens a pre-filled email. Add your details and press Send." className="btn btn-navy" href={getUSPackageEmailHref("Essential")}>Start with Essential</a>
 <p className="alt">Month-to-month · 14 days’ notice to pause or cancel</p>
 </article>
 
@@ -110,7 +113,7 @@ export default function USPackages() {
 <li><svg aria-hidden="true" fill="none" height="17" viewBox="0 0 24 24" width="17"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#9a7d1e" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.4"></path></svg><span><strong>Full free bonus stack</strong> (about $990 of value — see below)</span></li>
 <li><svg aria-hidden="true" fill="none" height="17" viewBox="0 0 24 24" width="17"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#9a7d1e" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.4"></path></svg><span>Overnight US delivery · 2 revision rounds</span></li>
 </ul>
-<a className="btn btn-gold" href="https://calendly.com/bishesh-mayfairtaxadvisors/new-meeting" rel="noopener noreferrer" target="_blank">Start with Growth</a>
+<a title="Opens a pre-filled email. Add your details and press Send." className="btn btn-gold" href={getUSPackageEmailHref("Growth")}>Start with Growth</a>
 <p className="alt">Founding clients: month 6 free on a 6-month commitment</p>
 </article>
 
@@ -129,13 +132,13 @@ export default function USPackages() {
 <li><svg aria-hidden="true" fill="none" height="17" viewBox="0 0 24 24" width="17"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#9a7d1e" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.4"></path></svg><span>Strategy workshop + quarterly brand refresh</span></li>
 <li><svg aria-hidden="true" fill="none" height="17" viewBox="0 0 24 24" width="17"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#9a7d1e" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.4"></path></svg><span>Full bonus stack · report + planning call</span></li>
 </ul>
-<a className="btn btn-navy" href="https://calendly.com/bishesh-mayfairtaxadvisors/new-meeting" rel="noopener noreferrer" target="_blank">Start with Partner</a>
+<a title="Opens a pre-filled email. Add your details and press Send." className="btn btn-navy" href={getUSPackageEmailHref("Partner")}>Start with Partner</a>
 <p className="alt">Limited places — selective availability applies</p>
 </article>
 </div>
 <div className="value-line">
 <span><b>Bought separately, Growth costs $1,700+.</b> As a monthly partner package it’s <span className="gold">$1,200</span> — one team, one brand system, everything ready to post.</span>
-<a className="btn btn-gold" href="https://calendly.com/bishesh-mayfairtaxadvisors/new-meeting" rel="noopener noreferrer" target="_blank">Book a Growth Call ↗</a>
+<a title="Opens a pre-filled email. Add your details and press Send." className="btn btn-gold" href={US_GROWTH_CALL_EMAIL_URL}>Book a Growth Call ↗</a>
 </div>
 </div>
 </section>
@@ -152,7 +155,7 @@ export default function USPackages() {
 <li><svg aria-hidden="true" fill="none" height="17" viewBox="0 0 24 24" width="17"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#d4af37" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.4"></path></svg><span>Cancelling early loses the free month.</span></li>
 <li><svg aria-hidden="true" fill="none" height="17" viewBox="0 0 24 24" width="17"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#d4af37" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.4"></path></svg><span>Same deliverables in the free month — no “unlimited extras,” no reduced service.</span></li>
 </ul>
-<div style={{"marginTop": "30px"}}><a className="btn btn-gold" href="https://calendly.com/bishesh-mayfairtaxadvisors/new-meeting" rel="noopener noreferrer" target="_blank">Claim a founding place ↗</a></div>
+<div style={{"marginTop": "30px"}}><a title="Opens a pre-filled email. Add your details and press Send." className="btn btn-gold" href={getUSPackageEmailHref("Founding offer")}>Claim a founding place ↗</a></div>
 </div>
 <div aria-label="Founding offer pricing in US dollars" className="found-math">
 <div className="row"><span>Growth package</span><b>$1,200 / month</b></div>
@@ -267,8 +270,8 @@ export default function USPackages() {
 <div className="container wrap">
 <p className="eyebrow" style={{"color": "var(--gold)"}}>APXL · London, serving US firms</p>
 <h2>More trust. Better conversations. More growth.</h2>
-<p>Book a growth call and we’ll start with your free profile audit and a sample carousel — no commitment, no passwords, nothing posted without your approval.</p>
-<a className="btn btn-gold" href="https://calendly.com/bishesh-mayfairtaxadvisors/new-meeting" rel="noopener noreferrer" target="_blank">Book a Growth Call ↗</a>
+<p>Email Sara to arrange a growth call. Add your firm’s details and preferred call times to the pre-filled email — we’ll start with your free profile audit and a sample carousel.</p>
+<a title="Opens a pre-filled email. Add your details and press Send." className="btn btn-gold" href={US_GROWTH_CALL_EMAIL_URL}>Book a Growth Call ↗</a>
 </div>
 </div>
 </main>
@@ -293,10 +296,10 @@ export default function USPackages() {
       <div className="footer-contact">
         <p className="footer-heading">Let’s talk about your growth</p>
         <h3>Your next chapter<br />starts with a conversation.</h3>
-        <p>Have a question about a package? Email Sara or book a growth call to find the right fit.</p>
-        <a className="footer-email" href="mailto:Sara@APXL.co.uk"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="3" stroke="currentColor" strokeWidth="1.7" /><path d="m4 7 8 6 8-6" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" /></svg>Sara@APXL.co.uk</a>
-        <a className="btn btn-gold" href="https://calendly.com/bishesh-mayfairtaxadvisors/new-meeting" rel="noopener noreferrer" target="_blank">Book a Growth Call <span aria-hidden="true">↗</span></a>
-        <span className="footer-contact-note">No commitment. Just a clear next step.</span>
+        <p>Have a question about a package? Email Sara or use the pre-filled growth-call email to tell us about your firm.</p>
+        <a className="footer-email" href="mailto:sara@apxl.co.uk"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="3" stroke="currentColor" strokeWidth="1.7" /><path d="m4 7 8 6 8-6" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" /></svg>Sara@APXL.co.uk</a>
+        <a title="Opens a pre-filled email. Add your details and press Send." className="btn btn-gold" href={US_GROWTH_CALL_EMAIL_URL}>Book a Growth Call <span aria-hidden="true">↗</span></a>
+        <span className="footer-contact-note">Add your details to the email, then press Send.</span>
       </div>
     </div>
     <div className="footer-bottom">

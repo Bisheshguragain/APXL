@@ -1,5 +1,7 @@
 "use client";
 
+import { GROWTH_CALL_EMAIL_URL } from "@/lib/growth-call-email";
+
 /* APXL Navbar — Dark Command Centre Design
  * Sticky top nav, deep navy bg, emerald CTA, mobile hamburger
  */
@@ -57,7 +59,7 @@ export default function Navbar() {
               {link.label}
             </Link>
           ))}
-          <a href="https://calendly.com/bishesh-mayfairtaxadvisors/new-meeting" target="_blank" rel="noopener noreferrer" className="apxl-btn-primary apxl-nav-cta">
+          <a title="Opens a pre-filled email. Add your details and press Send." href={GROWTH_CALL_EMAIL_URL} className="apxl-btn-primary apxl-nav-cta">
             Book a Growth Call
           </a>
         </nav>
@@ -84,7 +86,7 @@ export default function Navbar() {
               {link.label}
             </Link>
           ))}
-          <a href="https://calendly.com/bishesh-mayfairtaxadvisors/new-meeting" target="_blank" rel="noopener noreferrer" className="apxl-btn-primary" style={{ marginTop: "0.5rem", justifyContent: "center" }}>
+          <a title="Opens a pre-filled email. Add your details and press Send." href={GROWTH_CALL_EMAIL_URL} className="apxl-btn-primary" style={{ marginTop: "0.5rem", justifyContent: "center" }}>
             Book a Growth Call
           </a>
         </div>

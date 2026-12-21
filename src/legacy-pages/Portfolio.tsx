@@ -1,5 +1,7 @@
 "use client";
 
+import { GROWTH_CALL_EMAIL_URL } from "@/lib/growth-call-email";
+
 /* APXL Portfolio Page
  * Design: Dark Command Centre — Navy #0D1B2A | Emerald #00E5A0 | White #FFFFFF
  * Shows 6 client website projects with real homepage screenshots
@@ -8,7 +10,6 @@ import PageWrapper from "@/components/PageWrapper";
 import SEOHead from "@/components/SEOHead";
 import { ArrowUpRight, Globe, CheckCircle } from "lucide-react";
 
-const CALENDLY = "https://calendly.com/bishesh-mayfairtaxadvisors/new-meeting";
 
 const PROJECTS = [
   {
@@ -236,7 +237,7 @@ export default function Portfolio() {
               "Full SEO optimisation (on-page + technical)",
               "Fast load times — Core Web Vitals compliant",
               "Clear calls-to-action on every page",
-              "Lead capture forms or Calendly integration",
+              "Lead capture forms or email enquiry flows",
               "Google Analytics & Search Console setup",
               "GDPR-compliant cookie consent banner",
               "Blog / content section for ongoing SEO",
@@ -263,9 +264,7 @@ export default function Portfolio() {
               Book a free 30-minute growth call with the APXL team. We will discuss your goals, your market, and exactly how we can build you a site that converts.
             </p>
             <a
-              href={CALENDLY}
-              target="_blank"
-              rel="noopener noreferrer"
+              href={GROWTH_CALL_EMAIL_URL}
               className="apxl-btn-primary"
               style={{ textDecoration: "none", display: "inline-flex", alignItems: "center", gap: "0.625rem", fontSize: "1.0625rem", padding: "1rem 2.25rem" }}
             >

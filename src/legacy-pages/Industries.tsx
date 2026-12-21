@@ -1,11 +1,12 @@
 "use client";
 
+import { GROWTH_CALL_EMAIL_URL } from "@/lib/growth-call-email";
+
 /* APXL Industries Page — text-box card design */
 import PageWrapper from "@/components/PageWrapper";
 import SEOHead from "@/components/SEOHead";
 import { ArrowUpRight } from "lucide-react";
 
-const CALENDLY = "https://calendly.com/bishesh-mayfairtaxadvisors/new-meeting";
 
 const INDUSTRIES = [
   {
@@ -161,9 +162,7 @@ export default function Industries() {
                 {/* Card footer */}
                 <div style={{ padding: "1.25rem 1.75rem", borderTop: "1px solid #E2E8F0" }}>
                   <a
-                    href={CALENDLY}
-                    target="_blank"
-                    rel="noopener noreferrer"
+                    href={GROWTH_CALL_EMAIL_URL}
                     style={{
                       display: "inline-flex",
                       alignItems: "center",
@@ -201,7 +200,7 @@ export default function Industries() {
           <p style={{ color: "rgba(255,255,255,0.65)", fontSize: "1.0625rem", maxWidth: "480px", margin: "0 auto 2.5rem", lineHeight: 1.75 }}>
             Get in touch and we will give you an honest view of whether we can help your business generate better quality enquiries.
           </p>
-          <a href={CALENDLY} target="_blank" rel="noopener noreferrer" className="apxl-btn-primary" style={{ fontSize: "1rem", textDecoration: "none", display: "inline-flex", alignItems: "center", gap: "0.5rem" }}>
+          <a title="Opens a pre-filled email. Add your details and press Send." href={GROWTH_CALL_EMAIL_URL} className="apxl-btn-primary" style={{ fontSize: "1rem", textDecoration: "none", display: "inline-flex", alignItems: "center", gap: "0.5rem" }}>
             Book a Growth Call <ArrowUpRight size={15} />
           </a>
         </div>

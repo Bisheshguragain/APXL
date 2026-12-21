@@ -1,18 +1,19 @@
 "use client";
 
-/* APXL Contact Page — no form, direct contact + Calendly CTA */
+import { GROWTH_CALL_EMAIL_URL } from "@/lib/growth-call-email";
+
+/* APXL Contact Page — no form, direct contact + pre-filled growth-call email */
 import PageWrapper from "@/components/PageWrapper";
 import SEOHead from "@/components/SEOHead";
 import { ArrowUpRight, CheckCircle2, Mail, Calendar } from "lucide-react";
 
-const CALENDLY = "https://calendly.com/bishesh-mayfairtaxadvisors/new-meeting";
 
 export default function Contact() {
   return (
     <PageWrapper>
       <SEOHead
         title="Book a Growth Call | Contact APXL"pageType="contact" 
-        description="Book a growth call with APXL and find out how we can help your UK business generate better quality enquiries. No obligation, no pressure."
+        description="Email APXL to arrange a free growth strategy call. Share your business goals and preferred times using a pre-filled enquiry email."
         canonical="https://apxl.co.uk/contact"
       />
 
@@ -25,7 +26,7 @@ export default function Contact() {
               Let's Talk About Your Growth
             </h1>
             <p style={{ color: "rgba(255,255,255,0.75)", fontSize: "1.0625rem", lineHeight: 1.8 }}>
-              Ready to start generating better quality enquiries? Book a free, no-obligation growth call directly in our calendar — or drop us an email and we will get back to you within one business day.
+              Ready to start generating better quality enquiries? Use our pre-filled email to tell us about your business and preferred call times. Add your details and press Send — we will get back to you within one business day.
             </p>
           </div>
         </div>
@@ -56,13 +57,11 @@ export default function Contact() {
                   Book a Growth Call
                 </h3>
                 <p style={{ color: "rgba(255,255,255,0.65)", fontSize: "0.9375rem", lineHeight: 1.7, margin: 0 }}>
-                  Pick a time that suits you. A free 30-minute call to explore whether APXL is the right fit for your business. No pressure, no obligation.
+                  Open a pre-filled email with a subject line and a simple checklist for your business details, goals and preferred call times. Add your answers and press Send; we will arrange your free growth call by email.
                 </p>
               </div>
               <a
-                href={CALENDLY}
-                target="_blank"
-                rel="noopener noreferrer"
+                href={GROWTH_CALL_EMAIL_URL}
                 className="apxl-btn-primary"
                 style={{ marginTop: "auto", fontSize: "0.9375rem", textDecoration: "none", display: "inline-flex", alignItems: "center", gap: "0.5rem" }}
               >
@@ -122,9 +121,9 @@ export default function Contact() {
           </div>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(4, 1fr)", gap: "1.5rem" }} className="steps-grid">
             {[
-              { n: "01", title: "You get in touch", body: "Book a call via Calendly or drop us an email — whichever suits you best." },
+              { n: "01", title: "You get in touch", body: "Send your business details and preferred call times using the pre-filled email. You review the draft and press Send in your email app." },
               { n: "02", title: "We review your situation", body: "We take a look at your business, your market, and what kind of leads would actually move the needle for you." },
-              { n: "03", title: "Growth call", body: "A short, focused call to understand your goals and give you an honest view of what APXL can deliver." },
+              { n: "03", title: "Growth call", body: "We agree a time by email, then have a short, focused call to understand your goals and give you an honest view of what APXL can deliver." },
               { n: "04", title: "We get to work", body: "If we are a good fit, we build your lead generation campaign and start delivering qualified enquiries." },
             ].map(step => (
               <div key={step.n} style={{
@@ -201,9 +200,7 @@ export default function Contact() {
             No obligation, no pressure. Just an honest conversation about whether APXL can help your business grow.
           </p>
           <a
-            href={CALENDLY}
-            target="_blank"
-            rel="noopener noreferrer"
+            href={GROWTH_CALL_EMAIL_URL}
             className="apxl-btn-primary"
             style={{ fontSize: "1.0625rem", textDecoration: "none", display: "inline-flex", alignItems: "center", gap: "0.5rem", padding: "1rem 2.25rem" }}
           >

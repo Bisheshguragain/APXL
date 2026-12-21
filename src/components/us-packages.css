@@ -45,6 +45,7 @@
 .us-packages-page .hero .tagline{font-weight:800;font-size:1.05rem;margin:26px 0 0;color:#fff}
 .us-packages-page .hero .tagline span{color:var(--us-gold)}
 .us-packages-page .hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.us-packages-page .hero-email-note{color:#c9d7ea;font-size:.8rem;margin:12px 0 0}
 .us-packages-page .hero-note{color:#9db4d2;font-size:.9rem;margin-top:18px}
 .us-packages-page .hero-note strong{color:var(--us-gold-soft)}
 .us-packages-page .stack{position:relative}

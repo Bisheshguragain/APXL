@@ -1,5 +1,7 @@
 "use client";
 
+import { GROWTH_CALL_EMAIL_URL } from "@/lib/growth-call-email";
+
 /* APXL Who We Are Page
  * Merges About + Services + Industries into one page with anchor sections.
  * Design: Navy #0D1B2A | Emerald #00E5A0 | White #FFFFFF
@@ -10,7 +12,6 @@ import PageWrapper from "@/components/PageWrapper";
 import SEOHead from "@/components/SEOHead";
 import { ArrowUpRight, CheckCircle2 } from "lucide-react";
 
-const CALENDLY = "https://calendly.com/bishesh-mayfairtaxadvisors/new-meeting";
 
 function useFadeUp() {
   const ref = useRef<HTMLDivElement>(null);
@@ -203,7 +204,7 @@ export default function WhoWeAre() {
           </div>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: "1.5rem" }} className="wwa-industries-grid">
             {INDUSTRIES.map(ind => (
-              <a key={ind.id} href={CALENDLY} target="_blank" rel="noopener noreferrer" id={ind.id} style={{ backgroundColor: "#F7F9FC", borderRadius: "1rem", border: "1px solid #E2E8F0", padding: "1.75rem", display: "flex", alignItems: "flex-start", gap: "1rem", textDecoration: "none", transition: "box-shadow 200ms ease, border-color 200ms ease, background 200ms ease" }}
+              <a title="Opens a pre-filled email. Add your details and press Send." key={ind.id} href={GROWTH_CALL_EMAIL_URL} id={ind.id} style={{ backgroundColor: "#F7F9FC", borderRadius: "1rem", border: "1px solid #E2E8F0", padding: "1.75rem", display: "flex", alignItems: "flex-start", gap: "1rem", textDecoration: "none", transition: "box-shadow 200ms ease, border-color 200ms ease, background 200ms ease" }}
                 onMouseEnter={e => { const el = e.currentTarget as HTMLElement; el.style.boxShadow = "0 6px 24px rgba(0,229,160,0.1)"; el.style.borderColor = "rgba(0,229,160,0.3)"; el.style.backgroundColor = "#FFFFFF"; }}
                 onMouseLeave={e => { const el = e.currentTarget as HTMLElement; el.style.boxShadow = "none"; el.style.borderColor = "#E2E8F0"; el.style.backgroundColor = "#F7F9FC"; }}
               >
@@ -229,7 +230,7 @@ export default function WhoWeAre() {
           <p style={{ color: "rgba(255,255,255,0.65)", fontSize: "1.0625rem", maxWidth: "480px", margin: "0 auto 2.5rem", lineHeight: 1.75 }}>
             Book a short growth call and find out whether APXL is the right fit for your business — no obligation.
           </p>
-          <a href={CALENDLY} target="_blank" rel="noopener noreferrer" className="apxl-btn-primary" style={{ fontSize: "1rem", textDecoration: "none", display: "inline-flex", alignItems: "center", gap: "0.5rem" }}>
+          <a title="Opens a pre-filled email. Add your details and press Send." href={GROWTH_CALL_EMAIL_URL} className="apxl-btn-primary" style={{ fontSize: "1rem", textDecoration: "none", display: "inline-flex", alignItems: "center", gap: "0.5rem" }}>
             Book a Growth Call <ArrowUpRight size={15} />
           </a>
         </div>

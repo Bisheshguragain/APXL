@@ -1,5 +1,7 @@
 "use client";
 
+import { GROWTH_CALL_EMAIL_URL } from "@/lib/growth-call-email";
+
 /* APXL Blog Post Detail Page — Full SEO-rich content for all 6 articles */
 import { Link, useParams } from "@/lib/wouter";
 import type { MouseEvent } from "react";
@@ -7,7 +9,6 @@ import { ArrowLeft, ArrowUpRight, Clock, CheckCircle2 } from "lucide-react";
 import SEOHead from "@/components/SEOHead";
 import PageWrapper from "@/components/PageWrapper";
 
-const CALENDLY = "https://calendly.com/bishesh-mayfairtaxadvisors/new-meeting";
 
 /* ─── Inline CTA component ─── */
 function InlineCTA({ headline, sub }: { headline: string; sub: string }) {
@@ -24,7 +25,7 @@ function InlineCTA({ headline, sub }: { headline: string; sub: string }) {
     }}>
       <p style={{ fontFamily: "'Sora', sans-serif", fontWeight: 700, color: "#FFFFFF", fontSize: "1.125rem", margin: 0 }}>{headline}</p>
       <p style={{ color: "rgba(255,255,255,0.65)", fontSize: "0.9375rem", lineHeight: 1.7, margin: 0 }}>{sub}</p>
-      <a href={CALENDLY} target="_blank" rel="noopener noreferrer" className="apxl-btn-primary" style={{ alignSelf: "flex-start", fontSize: "0.9rem", textDecoration: "none", display: "inline-flex", alignItems: "center", gap: "0.5rem" }}>
+      <a title="Opens a pre-filled email. Add your details and press Send." href={GROWTH_CALL_EMAIL_URL} className="apxl-btn-primary" style={{ alignSelf: "flex-start", fontSize: "0.9rem", textDecoration: "none", display: "inline-flex", alignItems: "center", gap: "0.5rem" }}>
         Book a Free Growth Call <ArrowUpRight size={14} />
       </a>
     </div>
@@ -1131,7 +1132,7 @@ export default function BlogPost() {
                 <p className="apxl-emerald-label" style={{ marginBottom: "0.75rem" }}>Ready to take action?</p>
                 <h3 style={{ fontFamily: "'Sora', sans-serif", fontWeight: 700, color: "#FFFFFF", fontSize: "1.375rem", marginBottom: "0.875rem" }}>Book a free growth call with APXL</h3>
                 <p style={{ color: "rgba(255,255,255,0.65)", fontSize: "0.9375rem", marginBottom: "1.75rem", maxWidth: "480px", margin: "0 auto 1.75rem", lineHeight: 1.7 }}>Find out how APXL can help your UK business generate better quality enquiries and turn them into real sales opportunities.</p>
-                <a href={CALENDLY} target="_blank" rel="noopener noreferrer" className="apxl-btn-primary" style={{ textDecoration: "none", display: "inline-flex", alignItems: "center", gap: "0.5rem", fontSize: "1rem", padding: "0.875rem 2rem" }}>
+                <a title="Opens a pre-filled email. Add your details and press Send." href={GROWTH_CALL_EMAIL_URL} className="apxl-btn-primary" style={{ textDecoration: "none", display: "inline-flex", alignItems: "center", gap: "0.5rem", fontSize: "1rem", padding: "0.875rem 2rem" }}>
                   Book a Growth Call <ArrowUpRight size={15} />
                 </a>
               </div>
@@ -1161,7 +1162,7 @@ export default function BlogPost() {
               <div className="blog-article-side-card" style={{ backgroundColor: "#0D1B2A", borderRadius: "1rem", padding: "1.5rem", border: "1px solid rgba(0,229,160,0.2)" }}>
                 <p style={{ fontFamily: "'Sora', sans-serif", fontWeight: 700, color: "#FFFFFF", fontSize: "1rem", marginBottom: "0.625rem", lineHeight: 1.4 }}>Want more leads for your business?</p>
                 <p style={{ color: "rgba(255,255,255,0.6)", fontSize: "0.8125rem", lineHeight: 1.65, marginBottom: "1.25rem" }}>Book a free 30-minute growth call with the APXL team.</p>
-                <a href={CALENDLY} target="_blank" rel="noopener noreferrer" className="apxl-btn-primary" style={{ textDecoration: "none", display: "flex", alignItems: "center", justifyContent: "center", gap: "0.5rem", fontSize: "0.875rem", padding: "0.75rem 1.25rem", width: "100%" }}>
+                <a title="Opens a pre-filled email. Add your details and press Send." href={GROWTH_CALL_EMAIL_URL} className="apxl-btn-primary" style={{ textDecoration: "none", display: "flex", alignItems: "center", justifyContent: "center", gap: "0.5rem", fontSize: "0.875rem", padding: "0.75rem 1.25rem", width: "100%" }}>
                   Book a Free Call <ArrowUpRight size={13} />
                 </a>
               </div>

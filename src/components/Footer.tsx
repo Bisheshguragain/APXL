@@ -1,5 +1,7 @@
 "use client";
 
+import { GROWTH_CALL_EMAIL_URL } from "@/lib/growth-call-email";
+
 /* APXL Footer — Dark Command Centre Design */
 import { Link } from "@/lib/wouter";
 import { ArrowUpRight } from "lucide-react";
@@ -46,7 +48,7 @@ export default function Footer() {
             <p style={{ color: "rgba(255,255,255,0.55)", fontSize: "0.8125rem", marginBottom: "1.25rem", lineHeight: 1.6 }}>
               Book a short growth call and see whether APXL is the right fit for your business.
             </p>
-            <a href="https://calendly.com/bishesh-mayfairtaxadvisors/new-meeting" target="_blank" rel="noopener noreferrer" className="apxl-btn-primary" style={{ fontSize: "0.875rem" }}>
+            <a title="Opens a pre-filled email. Add your details and press Send." href={GROWTH_CALL_EMAIL_URL} className="apxl-btn-primary" style={{ fontSize: "0.875rem" }}>
               Book a Growth Call <ArrowUpRight size={14} />
             </a>
           </div>

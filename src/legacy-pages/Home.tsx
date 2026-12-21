@@ -1,5 +1,7 @@
 "use client";
 
+import { GROWTH_CALL_EMAIL_URL } from "@/lib/growth-call-email";
+
 /* APXL Home Page — Light-mode sections after dark hero
  * Palette: Deep Navy #0D1B2A | Emerald #00E5A0 | White #FFFFFF | Light Grey #F7F9FC
  */
@@ -117,7 +119,7 @@ export default function Home() {
               APXL helps UK businesses attract better quality enquiries and turn them into real sales opportunities.
             </p>
             <div style={{ display: "flex", flexWrap: "wrap", gap: "1rem" }}>
-              <a href="https://calendly.com/bishesh-mayfairtaxadvisors/new-meeting" target="_blank" rel="noopener noreferrer" className="apxl-btn-primary" style={{ fontSize: "1rem" }}>
+              <a title="Opens a pre-filled email. Add your details and press Send." href={GROWTH_CALL_EMAIL_URL} className="apxl-btn-primary" style={{ fontSize: "1rem" }}>
                 Book a Growth Call <ArrowUpRight size={16} />
               </a>
               <Link href="/how-it-works" className="apxl-btn-outline-light" style={{ fontSize: "1rem" }}>
@@ -319,9 +321,9 @@ export default function Home() {
           <p className="apxl-fade-up" style={{ color: "rgba(255,255,255,0.7)", fontSize: "1.0625rem", lineHeight: 1.75, maxWidth: "540px", margin: "0 auto 2.5rem" }}>
             APXL is currently working with a limited number of businesses that want a clearer, more consistent way to generate quality enquiries.
           </p>
-          <Link href="/contact" className="apxl-btn-primary apxl-fade-up" style={{ fontSize: "1.0625rem", padding: "0.875rem 2rem" }}>
+          <a href={GROWTH_CALL_EMAIL_URL} title="Opens a pre-filled email. Add your details and press Send." className="apxl-btn-primary apxl-fade-up" style={{ fontSize: "1.0625rem", padding: "0.875rem 2rem" }}>
             Apply for a Growth Call <ArrowUpRight size={16} />
-          </Link>
+          </a>
         </div>
       </section>
 
@@ -348,7 +350,7 @@ export default function Home() {
           <p style={{ color: "rgba(255,255,255,0.65)", fontSize: "1.0625rem", lineHeight: 1.75, maxWidth: "480px", margin: "0 auto 2.5rem" }}>
             Book a short growth call and see whether APXL is the right fit for your business.
           </p>
-          <a href="https://calendly.com/bishesh-mayfairtaxadvisors/new-meeting" target="_blank" rel="noopener noreferrer" className="apxl-btn-primary" style={{ fontSize: "1.0625rem", padding: "0.875rem 2rem" }}>
+          <a title="Opens a pre-filled email. Add your details and press Send." href={GROWTH_CALL_EMAIL_URL} className="apxl-btn-primary" style={{ fontSize: "1.0625rem", padding: "0.875rem 2rem" }}>
             Book a Growth Call <ArrowUpRight size={16} />
           </a>
         </div>

@@ -1,5 +1,7 @@
 "use client";
 
+import { GROWTH_CALL_EMAIL_URL } from "@/lib/growth-call-email";
+
 /* APXL Blog / Insights Page */
 import PageWrapper from "@/components/PageWrapper";
 import SEOHead from "@/components/SEOHead";
@@ -270,7 +272,7 @@ export default function Blog() {
           <p style={{ color: "#4A5568", fontSize: "1.0625rem", maxWidth: "480px", margin: "0 auto 2.5rem", lineHeight: 1.75 }}>
             Book a growth call and find out how APXL can help your business generate better quality enquiries.
           </p>
-          <a href="https://calendly.com/bishesh-mayfairtaxadvisors/new-meeting" target="_blank" rel="noopener noreferrer" className="apxl-btn-primary" style={{ fontSize: "1rem" }}>
+          <a title="Opens a pre-filled email. Add your details and press Send." href={GROWTH_CALL_EMAIL_URL} className="apxl-btn-primary" style={{ fontSize: "1rem" }}>
             Book a Growth Call <ArrowUpRight size={15} />
           </a>
         </div>
