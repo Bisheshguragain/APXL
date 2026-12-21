@@ -8,7 +8,7 @@ export const contentType = "image/png";
 export const runtime = "nodejs";
 
 export default async function Image() {
-  const logo = await readFile(path.join(process.cwd(), "public/images/APXLlogo-Copy_ce0fdade.png"));
+  const logo = await readFile(path.join(process.cwd(), "public/images/apxl-logo-us-gold.png"));
   return new ImageResponse(
     <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", background: "#0F1426", color: "white", padding: "38px 64px", fontFamily: "sans-serif" }}>
       <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", width: "100%", marginBottom: 24 }}>

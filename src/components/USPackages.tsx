@@ -6,7 +6,7 @@ export default function USPackages() {
 <div className="topbar"><div className="wrap"><a href="mailto:hello@apxl.co.uk">hello@apxl.co.uk</a></div></div>
 <header className="site">
 <div className="wrap">
-<a aria-label="APXL home" className="logo" href="/"><img alt="APXL — Choose Your Lead" className="brand-logo" height="108" src="/images/APXLlogo-Copy_ce0fdade.png" width="174" /></a>
+<a aria-label="APXL home" className="logo" href="/"><img alt="APXL — Choose Your Lead" className="brand-logo" height="108" src="/images/apxl-logo-us-gold.png" width="174" /></a>
 <nav aria-label="Page" className="main">
 <a href="#packages">Packages</a>
 <a href="#founding">Founding offer</a>
@@ -274,7 +274,7 @@ export default function USPackages() {
 </main><footer>
 <div className="wrap">
 <div>
-<a aria-label="APXL home" className="logo" href="/"><img alt="APXL — Choose Your Lead" className="brand-logo" height="108" src="/images/APXLlogo-Copy_ce0fdade.png" width="174" /></a>
+<a aria-label="APXL home" className="logo" href="/"><img alt="APXL — Choose Your Lead" className="brand-logo" height="108" src="/images/apxl-logo-us-gold.png" width="174" /></a>
 <p style={{"margin": "12px 0 0"}}>APXL — London-based, serving US professional firms.<br /><a href="/">apxl.co.uk</a> · <a href="mailto:hello@apxl.co.uk">hello@apxl.co.uk</a></p>
 </div>
 <nav aria-label="Footer">
