@@ -3,9 +3,9 @@ export default function USPackages() {
   return (
     <div className="us-packages-page" lang="en-US">
 <a className="skip-link" href="#us-main">Skip to main content</a>
-<div className="topbar"><div className="wrap"><a href="mailto:Sara@APXL.co.uk">Sara@APXL.co.uk</a></div></div>
+<div className="topbar"><div className="container wrap"><a href="mailto:Sara@APXL.co.uk">Sara@APXL.co.uk</a></div></div>
 <header className="site">
-<div className="wrap">
+<div className="container wrap">
 <a aria-label="APXL home" className="logo" href="/"><img alt="APXL — Choose Your Lead" className="brand-logo" height="108" src="/images/apxl-logo-us-gold.png" width="174" /></a>
 <nav aria-label="Page" className="main">
 <a href="#packages">Packages</a>
@@ -19,7 +19,7 @@ export default function USPackages() {
 </header>
 
 <main id="us-main"><div className="hero">
-<div className="wrap hero-grid">
+<div className="container wrap hero-grid">
 <div>
 <p className="eyebrow">Content marketing for US professional services</p>
 <h1>APXL for <em>US Professional Services</em></h1>
@@ -54,7 +54,7 @@ export default function USPackages() {
 </div>
 
 <div className="trust">
-<div className="wrap trust-grid">
+<div className="container wrap trust-grid">
 <div className="trust-item"><svg aria-hidden="true" fill="none" height="22" viewBox="0 0 24 24" width="22"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6l7-3z" stroke="#9a7d1e" strokeLinejoin="round" strokeWidth="1.8"></path><path d="M9 12l2.2 2.2L15.5 10" stroke="#9a7d1e" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.8"></path></svg><div><b>Professional-services fluency</b><span>Tax, accounting, legal and consulting — written like your clients talk.</span></div></div>
 <div className="trust-item"><svg aria-hidden="true" fill="none" height="22" viewBox="0 0 24 24" width="22"><path d="M20 13.5A8.5 8.5 0 1 1 10.5 4a7 7 0 0 0 9.5 9.5z" stroke="#9a7d1e" strokeLinejoin="round" strokeWidth="1.8"></path></svg><div><b>Overnight US delivery</b><span>London-based team: brief us at close of business, wake up to finished work.</span></div></div>
 <div className="trust-item"><svg aria-hidden="true" fill="none" height="22" viewBox="0 0 24 24" width="22"><circle cx="11" cy="11" r="7" stroke="#9a7d1e" strokeWidth="1.8"></circle><path d="M16.5 16.5L21 21" stroke="#9a7d1e" strokeLinecap="round" strokeWidth="1.8"></path></svg><div><b>Checked, not guessed</b><span>Deadlines, figures and claims verified before they reach your feed.</span></div></div>
@@ -65,7 +65,7 @@ export default function USPackages() {
 </div>
 
 <section id="packages">
-<div className="wrap">
+<div className="container wrap">
 <div className="pkg-head">
 <div>
 <p className="eyebrow">Monthly packages · USD</p>
@@ -141,7 +141,7 @@ export default function USPackages() {
 </section>
 
 <section className="founding" id="founding">
-<div className="wrap found-grid">
+<div className="container wrap found-grid">
 <div>
 <p className="eyebrow">Founding client offer · First 3 US firms</p>
 <h2>Commit to 6 months of Growth.<br />Month 6 is free.</h2>
@@ -166,7 +166,7 @@ export default function USPackages() {
 </section>
 
 <section id="bonuses">
-<div className="wrap">
+<div className="container wrap">
 <p className="eyebrow">Included free</p>
 <h2>The bonus stack</h2>
 <p className="lede" style={{"marginTop": "16px"}}>Growth and Partner include the full stack. Essential includes the profile audit and the 30-idea bank. Every bonus is fixed and named — no scope creep, no surprises.</p>
@@ -186,7 +186,7 @@ export default function USPackages() {
 </section>
 
 <section className="how" id="how">
-<div className="wrap">
+<div className="container wrap">
 <p className="eyebrow">How it works</p>
 <h2>End to end, without the chasing</h2>
 <div className="steps">
@@ -200,7 +200,7 @@ export default function USPackages() {
 </section>
 
 <section>
-<div className="wrap split">
+<div className="container wrap split">
 <div>
 <p className="eyebrow">Clear boundaries</p>
 <h2 style={{"fontSize": "clamp(1.6rem,3vw,2.1rem)"}}>What’s not included</h2>
@@ -227,7 +227,7 @@ export default function USPackages() {
 </section>
 
 <section className="faq" id="faq">
-<div className="wrap">
+<div className="container wrap">
 <p className="eyebrow">Questions</p>
 <h2>Before you ask</h2>
 <div className="faq-list">
@@ -264,7 +264,7 @@ export default function USPackages() {
 </section>
 
 <div className="cta-band">
-<div className="wrap">
+<div className="container wrap">
 <p className="eyebrow" style={{"color": "var(--gold)"}}>APXL · London, serving US firms</p>
 <h2>More trust. Better conversations. More growth.</h2>
 <p>Book a growth call and we’ll start with your free profile audit and a sample carousel — no commitment, no passwords, nothing posted without your approval.</p>
@@ -272,7 +272,7 @@ export default function USPackages() {
 </div>
 </div>
 </main><footer>
-<div className="wrap">
+<div className="container wrap">
 <div>
 <a aria-label="APXL home" className="logo" href="/"><img alt="APXL — Choose Your Lead" className="brand-logo" height="108" src="/images/apxl-logo-us-gold.png" width="174" /></a>
 <p style={{"margin": "12px 0 0"}}>APXL — London-based, serving US professional firms.<br /><a href="/">apxl.co.uk</a> · <a href="mailto:Sara@APXL.co.uk">Sara@APXL.co.uk</a></p>
