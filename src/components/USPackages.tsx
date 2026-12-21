@@ -3,7 +3,7 @@ export default function USPackages() {
   return (
     <div className="us-packages-page" lang="en-US">
 <a className="skip-link" href="#us-main">Skip to main content</a>
-<div className="topbar"><div className="wrap"><a href="mailto:hello@apxl.co.uk">hello@apxl.co.uk</a></div></div>
+<div className="topbar"><div className="wrap"><a href="mailto:Sara@APXL.co.uk">Sara@APXL.co.uk</a></div></div>
 <header className="site">
 <div className="wrap">
 <a aria-label="APXL home" className="logo" href="/"><img alt="APXL — Choose Your Lead" className="brand-logo" height="108" src="/images/apxl-logo-us-gold.png" width="174" /></a>
@@ -275,7 +275,7 @@ export default function USPackages() {
 <div className="wrap">
 <div>
 <a aria-label="APXL home" className="logo" href="/"><img alt="APXL — Choose Your Lead" className="brand-logo" height="108" src="/images/apxl-logo-us-gold.png" width="174" /></a>
-<p style={{"margin": "12px 0 0"}}>APXL — London-based, serving US professional firms.<br /><a href="/">apxl.co.uk</a> · <a href="mailto:hello@apxl.co.uk">hello@apxl.co.uk</a></p>
+<p style={{"margin": "12px 0 0"}}>APXL — London-based, serving US professional firms.<br /><a href="/">apxl.co.uk</a> · <a href="mailto:Sara@APXL.co.uk">Sara@APXL.co.uk</a></p>
 </div>
 <nav aria-label="Footer">
 <a href="#packages">Packages</a>
