@@ -2,13 +2,13 @@ import { US_PACKAGES_FAQS } from "@/lib/us-packages-content";
 import { SITE_URL } from "@/lib/seo";
 
 export const US_PACKAGES_TITLE = "US Content Marketing Packages for Professional Firms";
-export const US_PACKAGES_DESCRIPTION = "LinkedIn content and social media packages for US tax, accounting, legal and consulting firms. From $1,000/month with APXL. Book a free growth call.";
+export const US_PACKAGES_DESCRIPTION = "US content packages for tax, accounting, consulting, roofing, remodeling, HVAC, plumbing, solar and landscaping firms. From $1,000/month with APXL.";
 export const US_PACKAGES_URL = "https://www.apxl.co.uk/us-packages";
 
 const packages = [
-  { name: "Essential", price: 1000, description: "12 content pieces including 3 carousels per month for one LinkedIn platform, with captions, hashtags, calendar, scheduling and a monthly mini-report." },
-  { name: "Growth", price: 1200, description: "16 content pieces including 5 carousels per month across two platforms, plus one monthly business asset, profile optimization, reporting and a planning call." },
-  { name: "Partner", price: 1800, description: "20 content pieces including 8 carousels per month, founder and company LinkedIn plus Instagram, a newsletter, two business assets and four short-video scripts." }
+  { name: "Essential", price: 1000, description: "12 contents + 3 carousels = 15 pieces/month for one LinkedIn platform, with captions, hashtags, calendar, scheduling and a monthly mini-report." },
+  { name: "Growth", price: 1200, description: "16 contents + 5 carousels = 21 pieces/month across two platforms, plus one monthly business asset, profile optimization, reporting and a planning call." },
+  { name: "Partner", price: 1800, description: "20 contents + 8 carousels = 28 pieces/month, founder and company LinkedIn plus Instagram, a newsletter, two business assets and four short-video scripts." }
 ];
 
 export const US_PACKAGES_SCHEMA = {
@@ -32,11 +32,11 @@ export const US_PACKAGES_SCHEMA = {
       "@id": `${US_PACKAGES_URL}#service`,
       name: "Content marketing for US professional services firms",
       serviceType: "LinkedIn and social media content marketing",
-      description: "London-based content planning, copywriting, carousel design, client decks, one-pagers and scheduling for US tax, accounting, legal and consulting firms. All content requires client approval.",
+      description: "London-based content planning, copywriting, carousel design, client decks, one-pagers and scheduling for US tax, accounting, consulting, roofing, remodeling, HVAC, plumbing, solar and landscaping firms. All content requires client approval.",
       url: US_PACKAGES_URL,
       provider: { "@id": `${SITE_URL}/#organization` },
       areaServed: { "@type": "Country", name: "United States", identifier: "US" },
-      audience: { "@type": "BusinessAudience", audienceType: "US tax, accounting, legal and consulting firms" },
+      audience: { "@type": "BusinessAudience", audienceType: "US tax, accounting, consulting, roofing, remodeling, HVAC, plumbing, solar and landscaping firms" },
       hasOfferCatalog: { "@id": `${US_PACKAGES_URL}#packages` }
     },
     {

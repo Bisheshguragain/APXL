@@ -25,7 +25,7 @@ export default function USPackages() {
 <div>
 <p className="eyebrow">Content marketing for US professional services</p>
 <h1>APXL for <em>US Professional Services</em></h1>
-<p className="sub">LinkedIn content, carousels, client decks and one-pagers for US tax, accounting, legal and consulting firms — planned, designed, checked and ready to post. London-based, delivered overnight US time.</p>
+<p className="sub">LinkedIn content, carousels, client decks and one-pagers for US tax, accounting, consulting, roofing, remodeling, HVAC, plumbing, solar and landscaping firms — planned, designed, checked and ready to post. London-based, delivered overnight US time.</p>
 <p className="tagline">More trust. Better conversations. <span>More growth.</span></p>
 <div className="hero-actions">
 <a className="btn btn-gold" href="#packages">See the packages ↓</a>
@@ -37,9 +37,9 @@ export default function USPackages() {
 <div aria-label="What one month looks like" className="stack">
 <div className="stack-card">
 <span className="k">This month · Content calendar</span>
-<h3>16 content pieces planned before we design a thing</h3>
+<h3>21 pieces planned before we design a thing</h3>
 <p>Dates, hooks, formats and calls to action — you approve the plan first, then we produce it.</p>
-<div className="stack-meta"><span className="chip gold">5 carousels</span><span className="chip">11 posts</span><span className="chip">2 platforms</span></div>
+<div className="stack-meta"><span className="chip gold">5 carousels</span><span className="chip">16 contents</span><span className="chip">2 platforms</span></div>
 </div>
 <div className="stack-card offset">
 <span className="k">Monthly business asset</span>
@@ -82,10 +82,10 @@ export default function USPackages() {
 <span className="name">Essential</span>
 <p className="who">For firms starting a consistent LinkedIn presence.</p>
 <p className="price"><b>$1,000</b> <span>/month</span></p>
-<p className="per">12 content pieces · about <strong>$83 per content</strong>, strategy included</p>
+<p className="per">12 contents + 3 carousels = 15 pieces/month · about <strong>$83 per content</strong>, strategy included</p>
 <ul>
 <li><svg aria-hidden="true" fill="none" height="17" viewBox="0 0 24 24" width="17"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#9a7d1e" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.4"></path></svg><span><strong>1 platform</strong> — LinkedIn company or founder page</span></li>
-<li><svg aria-hidden="true" fill="none" height="17" viewBox="0 0 24 24" width="17"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#9a7d1e" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.4"></path></svg><span><strong>12 content pieces</strong> a month, including <strong>3 carousels</strong></span></li>
+<li><svg aria-hidden="true" fill="none" height="17" viewBox="0 0 24 24" width="17"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#9a7d1e" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.4"></path></svg><span><strong>12 contents</strong> + <strong>3 carousels</strong> = 15 pieces/month</span></li>
 <li><svg aria-hidden="true" fill="none" height="17" viewBox="0 0 24 24" width="17"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#9a7d1e" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.4"></path></svg><span>Captions and hashtags written for you</span></li>
 <li><svg aria-hidden="true" fill="none" height="17" viewBox="0 0 24 24" width="17"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#9a7d1e" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.4"></path></svg><span>Monthly content calendar, approved by you first</span></li>
 <li><svg aria-hidden="true" fill="none" height="17" viewBox="0 0 24 24" width="17"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#9a7d1e" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.4"></path></svg><span>Scheduling handled end to end</span></li>
@@ -102,10 +102,10 @@ export default function USPackages() {
 <span className="name">Growth</span>
 <p className="who">For firms that want to be seen — and sent — every week.</p>
 <p className="price"><b>$1,200</b> <span>/month</span></p>
-<p className="per">16 content pieces + a monthly asset · about <strong>$75 per content</strong></p>
+<p className="per">16 contents + 5 carousels = 21 pieces/month + a monthly asset · about <strong>$75 per content</strong></p>
 <ul>
 <li><svg aria-hidden="true" fill="none" height="17" viewBox="0 0 24 24" width="17"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#9a7d1e" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.4"></path></svg><span><strong>2 platforms</strong> — founder + company LinkedIn, or LinkedIn + Instagram</span></li>
-<li><svg aria-hidden="true" fill="none" height="17" viewBox="0 0 24 24" width="17"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#9a7d1e" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.4"></path></svg><span><strong>16 content pieces</strong> a month, including <strong>5 carousels</strong></span></li>
+<li><svg aria-hidden="true" fill="none" height="17" viewBox="0 0 24 24" width="17"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#9a7d1e" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.4"></path></svg><span><strong>16 contents</strong> + <strong>5 carousels</strong> = 21 pieces/month</span></li>
 <li><svg aria-hidden="true" fill="none" height="17" viewBox="0 0 24 24" width="17"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#9a7d1e" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.4"></path></svg><span>Captions, hashtags, calendar and scheduling</span></li>
 <li><svg aria-hidden="true" fill="none" height="17" viewBox="0 0 24 24" width="17"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#9a7d1e" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.4"></path></svg><span>Profile optimization — headline, banner, about, featured</span></li>
 <li><svg aria-hidden="true" fill="none" height="17" viewBox="0 0 24 24" width="17"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#9a7d1e" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.4"></path></svg><span><strong>1 monthly business asset</strong> — client deck, one-pager, company profile or newsletter</span></li>
@@ -121,10 +121,10 @@ export default function USPackages() {
 <span className="name">Partner</span>
 <p className="who">For firms building a serious, multi-channel authority.</p>
 <p className="price"><b>$1,800</b> <span>/month</span></p>
-<p className="per">20 content pieces + newsletter + 2 assets · <strong>priority turnaround</strong></p>
+<p className="per">20 contents + 8 carousels = 28 pieces/month + newsletter + 2 assets · <strong>priority turnaround</strong></p>
 <ul>
 <li><svg aria-hidden="true" fill="none" height="17" viewBox="0 0 24 24" width="17"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#9a7d1e" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.4"></path></svg><span><strong>Founder + company LinkedIn + Instagram</strong></span></li>
-<li><svg aria-hidden="true" fill="none" height="17" viewBox="0 0 24 24" width="17"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#9a7d1e" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.4"></path></svg><span><strong>20 content pieces</strong> a month, including <strong>8 carousels</strong></span></li>
+<li><svg aria-hidden="true" fill="none" height="17" viewBox="0 0 24 24" width="17"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#9a7d1e" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.4"></path></svg><span><strong>20 contents</strong> + <strong>8 carousels</strong> = 28 pieces/month</span></li>
 <li><svg aria-hidden="true" fill="none" height="17" viewBox="0 0 24 24" width="17"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#9a7d1e" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.4"></path></svg><span><strong>Monthly newsletter</strong>, written and designed</span></li>
 <li><svg aria-hidden="true" fill="none" height="17" viewBox="0 0 24 24" width="17"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#9a7d1e" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.4"></path></svg><span><strong>2 business assets</strong> a month — decks, one-pagers, profiles</span></li>
 <li><svg aria-hidden="true" fill="none" height="17" viewBox="0 0 24 24" width="17"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#9a7d1e" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.4"></path></svg><span><strong>4 short-video scripts</strong> + caption packs a month</span></li>
